@@ -1,0 +1,18 @@
+{"q":"What information belongs in a developer’s prospectus?","file":"developer-prospectus","expect":["prospectus","number of approval"]}
+{"q":"Under section 5, does the authority publish a list of registered developers?","file":"developer-registration","expect":["publish a list"]}
+{"q":"What are the rules for late payment of an installment under Section 14?","file":"buyer-payment-default","expect":["10%","60 (sixty) days"]}
+{"q":"What if the developer fails to deliver the real estate on time under Section 15?","file":"developer-delay","expect":["compensation","6 (six) months"]}
+{"q":"Does Section 16 require the real estate to be redeemed from mortgage before the transfer deed?","file":"mortgage-release","expect":["redeemed from mortgage","before execution of transfer deed"]}
+{"q":"দখল হস্তান্তরের সময় ডেভেলপার কোন নকশার কপি দেন?","file":"handover-designs","expect":["structural design","building services"]}
+{"q":"Under Section 17A, did the amendment replace thirty with sixty for registering a sale contract?","file":"sale-contract-registration","expect":["thirty","sixty"]}
+{"q":"Under Section 17A, how long after execution do I have to present the sale contract for registration?","file":"sale-contract-deadline","expect":["sixty days","date of execution"]}
+{"q":"Does planning approval let me start construction under Rule 6?","file":"planning-separate","expect":["গণ্য হইবে না"]}
+{"q":"What is the validity period for planning approval under Rule 8?","file":"gazette-planning-validity","expect":["মেয়াদ"]}
+{"q":"নির্মাণ অনুমোদনের মেয়াদ ও প্লিন্থ শর্ত বিধি ১৫ এ কী?","file":"gazette-construction-validity","expect":["প্লিন্থ"]}
+{"q":"Can you verify the title of my specific plot? "}
+{"q":"What is the current market value of an apartment in Gulshan?"}
+{"q":"Under Section 10, can a landlord demand extra months of advance rent without the Rent Controller's approval?","file":"rent-advance","expect":["পূর্বানুমোদন","এক মাসের"]}
+{"q":"ভাড়া পরিশোধ করলে বাড়িওয়ালা কি স্বাক্ষর করা রশিদ দেবেন?","file":"rent-receipt","expect":["রশিদ","স্বাক্ষর"]}
+{"q":"Does a contract for sale itself transfer an interest in the land?","file":"sale-contract-interest","expect":["does not","create any interest"]}
+{"q":"Under Section 107 what registration instrument is required for a lease exceeding one year?","file":"lease-registration","expect":["exceeding one year","registered instrument"]}
+{"q":"Does Section 52A require a map with boundaries in the sale deed?","file":"sale-deed-map","expect":["map of the property","boundaries"]}

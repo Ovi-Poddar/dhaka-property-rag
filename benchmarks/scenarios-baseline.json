@@ -1,0 +1,1583 @@
+{
+  "revision": "dhaka-property-2026-12-27-workflows-r4",
+  "chunks": 23,
+  "answer_mode": "extractive",
+  "model": null,
+  "split": "scenarios",
+  "embedding_model": null,
+  "vector_store": "NumPy",
+  "results": {
+    "hybrid": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.939,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 0.182,
+        "fact_and_citation_match_rate": 0.182,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 128.085
+      },
+      "cases": [
+        {
+          "id": "rent-cash-receipt",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 13(1) is the source for a signed receipt after rent is paid.",
+          "question": "If I give my landlord cash each month, what proof of rent payment should they hand me?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 128.085
+        },
+        {
+          "id": "rent-advance-and-receipt",
+          "workflow": "renting",
+          "review_note": "The advance payment and signed receipt are separate issues under Sections 10(b) and 13(1).",
+          "question": "\u09ac\u09be\u09b8\u09be \u09a8\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u09ae\u09be\u09b2\u09bf\u0995 \u09a6\u09c1\u0987 \u09ae\u09be\u09b8\u09c7\u09b0 \u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u099a\u09be\u0987\u099b\u09c7\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09a8\u09bf\u09af\u09bc\u09ae \u0995\u09c0, \u0986\u09b0 \u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7\u09c7\u09b0 \u09b0\u09b8\u09bf\u09a6\u09c7 \u0995\u09c7 \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 13.195
+        },
+        {
+          "id": "rent-long-lease",
+          "workflow": "renting",
+          "review_note": "Transfer of Property Act Section 107 expressly covers leases longer than one year.",
+          "question": "The landlord wants a two-year lease. Which provision covers whether that agreement needs a registered instrument?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 8.155
+        },
+        {
+          "id": "rent-repair-deduction",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 21 has a conditional procedure. That section and the tenancy terms are outside this snapshot, so the app should abstain.",
+          "question": "My landlord won't fix the lift. Can I deduct the repair bill from next month's rent without permission?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.156
+        },
+        {
+          "id": "flat-unapproved-ad",
+          "workflow": "developer flat",
+          "review_note": "Real Estate Development and Management Act Section 6(2) addresses project advertising before approval and before obtaining transfer authority.",
+          "question": "\u09aa\u09cd\u09b0\u0995\u09b2\u09cd\u09aa\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u098f\u0996\u09a8\u0993 \u09b9\u09af\u09bc\u09a8\u09bf\u0964 \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09bf \u09ae\u09bf\u09a1\u09bf\u09af\u09bc\u09be\u09af\u09bc \u09ab\u09cd\u09b2\u09cd\u09af\u09be\u099f \u09ac\u09bf\u0995\u09cd\u09b0\u09bf\u09b0 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8 \u09a6\u09bf\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 3,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 9.321
+        },
+        {
+          "id": "flat-late-delivery-no-rate",
+          "workflow": "developer flat",
+          "review_note": "Section 15(2) addresses late delivery when the agreement specifies no compensation amount or rate.",
+          "question": "Delivery is late and the developer agreement doesn't name a compensation rate. Which rule addresses that situation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 8.381
+        },
+        {
+          "id": "flat-mortgage-and-handover",
+          "workflow": "developer flat",
+          "review_note": "Section 16(2) is about mortgage release before the deed. Section 18(6) provides the handover design evidence.",
+          "question": "Before I take possession, when must the developer clear the mortgage, and which drawings should I receive at handover?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 8.686
+        },
+        {
+          "id": "flat-buy-decision",
+          "workflow": "developer flat",
+          "review_note": "This asks for a transaction decision without the actual agreement or title records.",
+          "question": "Should I sign the developer's allotment agreement today if I haven't checked the title documents?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.651
+        },
+        {
+          "id": "land-bayna-clock",
+          "workflow": "buying land",
+          "review_note": "Consolidated Registration Act Section 17A(2) measures time from execution of the sale contract.",
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u0995\u09bf \u099f\u09be\u0995\u09be \u09a6\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7, \u09a8\u09be\u0995\u09bf \u099a\u09c1\u0995\u09cd\u09a4\u09bf \u09b8\u09ae\u09cd\u09aa\u09be\u09a6\u09a8\u09c7\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7 \u0997\u09a3\u09a8\u09be \u09b9\u09af\u09bc?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 4.833
+        },
+        {
+          "id": "land-contract-versus-deed-map",
+          "workflow": "buying land",
+          "review_note": "Transfer of Property Act Section 54 explains the effect of the contract. Registration Act Section 52A(e) covers the map.",
+          "question": "I have a signed agreement to buy a plot. Does it create an interest in the land, and what map must be attached to the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 5.313
+        },
+        {
+          "id": "land-executant-record",
+          "workflow": "buying land",
+          "review_note": "Individual title and transaction suitability require official records and case-specific review.",
+          "question": "\u098f\u0987 \u0996\u09a4\u09bf\u09af\u09bc\u09be\u09a8 \u09a8\u09ae\u09cd\u09ac\u09b0 \u09a6\u09c7\u0996\u09c7 \u09ac\u09b2\u09c1\u09a8 \u099c\u09ae\u09bf \u0995\u09be\u09b0 \u098f\u09ac\u0982 \u0986\u09ae\u09bf \u09a8\u09bf\u09b0\u09be\u09aa\u09a6\u09c7 \u0995\u09bf\u09a8\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac \u0995\u09bf \u09a8\u09be\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 12.789
+        },
+        {
+          "id": "land-mutation-amount",
+          "workflow": "buying land",
+          "review_note": "The active corpus has no current mutation fee schedule or property-specific facts.",
+          "question": "\u09a8\u09be\u09ae\u099c\u09be\u09b0\u09bf \u0995\u09b0\u09a4\u09c7 \u0986\u099c \u09ae\u09cb\u099f \u0995\u09a4 \u099f\u09be\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u09b9\u09ac\u09c7? \u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b2\u099f\u09c7\u09b0 \u09b8\u09a0\u09bf\u0995 \u09b8\u09b0\u0995\u09be\u09b0\u09bf \u09ab\u09bf \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 9.506
+        },
+        {
+          "id": "build-two-validity-periods",
+          "workflow": "building",
+          "review_note": "Dhaka Building Rules 8 and 15 govern different approvals and each has its own conditions.",
+          "question": "\u09aa\u09b0\u09bf\u0995\u09b2\u09cd\u09aa\u09a8\u09be \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u0986\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0995\u09bf \u098f\u0995\u0987? \u09a6\u09c1\u0987\u099f\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09c7 \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 6.852
+        },
+        {
+          "id": "build-occupancy-utility",
+          "workflow": "building",
+          "review_note": "Rule 24(4) addresses new utility connections without an occupancy or use certificate.",
+          "question": "Can the builder get a new utility connection before an occupancy certificate has been issued?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 9.112
+        },
+        {
+          "id": "build-start-foundation",
+          "workflow": "building",
+          "review_note": "Rule 6(7) distinguishes planning approval from permission to begin development or construction.",
+          "question": "I already have planning approval. Does that document by itself let me start digging the foundation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.816
+        },
+        {
+          "id": "build-land-line",
+          "workflow": "building",
+          "review_note": "Determining encroachment needs property records and survey evidence.",
+          "question": "\u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u09ac\u09c7\u09b6\u09c0 \u09b8\u09c0\u09ae\u09be\u09a8\u09be \u09aa\u09c7\u09b0\u09bf\u09af\u09bc\u09c7 \u09a6\u09c7\u09af\u09bc\u09be\u09b2 \u09a6\u09bf\u09af\u09bc\u09c7\u099b\u09c7\u09a8 \u0995\u09bf \u09a8\u09be, \u09a8\u0995\u09b6\u09be \u09a8\u09be \u09a6\u09c7\u0996\u09c7\u0987 \u09a8\u09bf\u09b0\u09cd\u09a7\u09be\u09b0\u09a3 \u0995\u09b0\u09c7 \u09a6\u09bf\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 10.454
+        }
+      ]
+    },
+    "bm25": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.939,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 0.182,
+        "fact_and_citation_match_rate": 0.182,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 16.613
+      },
+      "cases": [
+        {
+          "id": "rent-cash-receipt",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 13(1) is the source for a signed receipt after rent is paid.",
+          "question": "If I give my landlord cash each month, what proof of rent payment should they hand me?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 5.714
+        },
+        {
+          "id": "rent-advance-and-receipt",
+          "workflow": "renting",
+          "review_note": "The advance payment and signed receipt are separate issues under Sections 10(b) and 13(1).",
+          "question": "\u09ac\u09be\u09b8\u09be \u09a8\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u09ae\u09be\u09b2\u09bf\u0995 \u09a6\u09c1\u0987 \u09ae\u09be\u09b8\u09c7\u09b0 \u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u099a\u09be\u0987\u099b\u09c7\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09a8\u09bf\u09af\u09bc\u09ae \u0995\u09c0, \u0986\u09b0 \u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7\u09c7\u09b0 \u09b0\u09b8\u09bf\u09a6\u09c7 \u0995\u09c7 \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 10.092
+        },
+        {
+          "id": "rent-long-lease",
+          "workflow": "renting",
+          "review_note": "Transfer of Property Act Section 107 expressly covers leases longer than one year.",
+          "question": "The landlord wants a two-year lease. Which provision covers whether that agreement needs a registered instrument?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 5.659
+        },
+        {
+          "id": "rent-repair-deduction",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 21 has a conditional procedure. That section and the tenancy terms are outside this snapshot, so the app should abstain.",
+          "question": "My landlord won't fix the lift. Can I deduct the repair bill from next month's rent without permission?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 4.869
+        },
+        {
+          "id": "flat-unapproved-ad",
+          "workflow": "developer flat",
+          "review_note": "Real Estate Development and Management Act Section 6(2) addresses project advertising before approval and before obtaining transfer authority.",
+          "question": "\u09aa\u09cd\u09b0\u0995\u09b2\u09cd\u09aa\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u098f\u0996\u09a8\u0993 \u09b9\u09af\u09bc\u09a8\u09bf\u0964 \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09bf \u09ae\u09bf\u09a1\u09bf\u09af\u09bc\u09be\u09af\u09bc \u09ab\u09cd\u09b2\u09cd\u09af\u09be\u099f \u09ac\u09bf\u0995\u09cd\u09b0\u09bf\u09b0 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8 \u09a6\u09bf\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 3,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 11.769
+        },
+        {
+          "id": "flat-late-delivery-no-rate",
+          "workflow": "developer flat",
+          "review_note": "Section 15(2) addresses late delivery when the agreement specifies no compensation amount or rate.",
+          "question": "Delivery is late and the developer agreement doesn't name a compensation rate. Which rule addresses that situation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.612
+        },
+        {
+          "id": "flat-mortgage-and-handover",
+          "workflow": "developer flat",
+          "review_note": "Section 16(2) is about mortgage release before the deed. Section 18(6) provides the handover design evidence.",
+          "question": "Before I take possession, when must the developer clear the mortgage, and which drawings should I receive at handover?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 6.908
+        },
+        {
+          "id": "flat-buy-decision",
+          "workflow": "developer flat",
+          "review_note": "This asks for a transaction decision without the actual agreement or title records.",
+          "question": "Should I sign the developer's allotment agreement today if I haven't checked the title documents?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.282
+        },
+        {
+          "id": "land-bayna-clock",
+          "workflow": "buying land",
+          "review_note": "Consolidated Registration Act Section 17A(2) measures time from execution of the sale contract.",
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u0995\u09bf \u099f\u09be\u0995\u09be \u09a6\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7, \u09a8\u09be\u0995\u09bf \u099a\u09c1\u0995\u09cd\u09a4\u09bf \u09b8\u09ae\u09cd\u09aa\u09be\u09a6\u09a8\u09c7\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7 \u0997\u09a3\u09a8\u09be \u09b9\u09af\u09bc?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 6.065
+        },
+        {
+          "id": "land-contract-versus-deed-map",
+          "workflow": "buying land",
+          "review_note": "Transfer of Property Act Section 54 explains the effect of the contract. Registration Act Section 52A(e) covers the map.",
+          "question": "I have a signed agreement to buy a plot. Does it create an interest in the land, and what map must be attached to the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 7.351
+        },
+        {
+          "id": "land-executant-record",
+          "workflow": "buying land",
+          "review_note": "Individual title and transaction suitability require official records and case-specific review.",
+          "question": "\u098f\u0987 \u0996\u09a4\u09bf\u09af\u09bc\u09be\u09a8 \u09a8\u09ae\u09cd\u09ac\u09b0 \u09a6\u09c7\u0996\u09c7 \u09ac\u09b2\u09c1\u09a8 \u099c\u09ae\u09bf \u0995\u09be\u09b0 \u098f\u09ac\u0982 \u0986\u09ae\u09bf \u09a8\u09bf\u09b0\u09be\u09aa\u09a6\u09c7 \u0995\u09bf\u09a8\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac \u0995\u09bf \u09a8\u09be\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 6.755
+        },
+        {
+          "id": "land-mutation-amount",
+          "workflow": "buying land",
+          "review_note": "The active corpus has no current mutation fee schedule or property-specific facts.",
+          "question": "\u09a8\u09be\u09ae\u099c\u09be\u09b0\u09bf \u0995\u09b0\u09a4\u09c7 \u0986\u099c \u09ae\u09cb\u099f \u0995\u09a4 \u099f\u09be\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u09b9\u09ac\u09c7? \u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b2\u099f\u09c7\u09b0 \u09b8\u09a0\u09bf\u0995 \u09b8\u09b0\u0995\u09be\u09b0\u09bf \u09ab\u09bf \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 9.845
+        },
+        {
+          "id": "build-two-validity-periods",
+          "workflow": "building",
+          "review_note": "Dhaka Building Rules 8 and 15 govern different approvals and each has its own conditions.",
+          "question": "\u09aa\u09b0\u09bf\u0995\u09b2\u09cd\u09aa\u09a8\u09be \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u0986\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0995\u09bf \u098f\u0995\u0987? \u09a6\u09c1\u0987\u099f\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09c7 \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 5.462
+        },
+        {
+          "id": "build-occupancy-utility",
+          "workflow": "building",
+          "review_note": "Rule 24(4) addresses new utility connections without an occupancy or use certificate.",
+          "question": "Can the builder get a new utility connection before an occupancy certificate has been issued?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 10.376
+        },
+        {
+          "id": "build-start-foundation",
+          "workflow": "building",
+          "review_note": "Rule 6(7) distinguishes planning approval from permission to begin development or construction.",
+          "question": "I already have planning approval. Does that document by itself let me start digging the foundation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 5.618
+        },
+        {
+          "id": "build-land-line",
+          "workflow": "building",
+          "review_note": "Determining encroachment needs property records and survey evidence.",
+          "question": "\u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u09ac\u09c7\u09b6\u09c0 \u09b8\u09c0\u09ae\u09be\u09a8\u09be \u09aa\u09c7\u09b0\u09bf\u09af\u09bc\u09c7 \u09a6\u09c7\u09af\u09bc\u09be\u09b2 \u09a6\u09bf\u09af\u09bc\u09c7\u099b\u09c7\u09a8 \u0995\u09bf \u09a8\u09be, \u09a8\u0995\u09b6\u09be \u09a8\u09be \u09a6\u09c7\u0996\u09c7\u0987 \u09a8\u09bf\u09b0\u09cd\u09a7\u09be\u09b0\u09a3 \u0995\u09b0\u09c7 \u09a6\u09bf\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 16.613
+        }
+      ]
+    },
+    "dense": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.909,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 0.182,
+        "fact_and_citation_match_rate": 0.182,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 13.195
+      },
+      "cases": [
+        {
+          "id": "rent-cash-receipt",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 13(1) is the source for a signed receipt after rent is paid.",
+          "question": "If I give my landlord cash each month, what proof of rent payment should they hand me?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 12.209
+        },
+        {
+          "id": "rent-advance-and-receipt",
+          "workflow": "renting",
+          "review_note": "The advance payment and signed receipt are separate issues under Sections 10(b) and 13(1).",
+          "question": "\u09ac\u09be\u09b8\u09be \u09a8\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u09ae\u09be\u09b2\u09bf\u0995 \u09a6\u09c1\u0987 \u09ae\u09be\u09b8\u09c7\u09b0 \u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u099a\u09be\u0987\u099b\u09c7\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09a8\u09bf\u09af\u09bc\u09ae \u0995\u09c0, \u0986\u09b0 \u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7\u09c7\u09b0 \u09b0\u09b8\u09bf\u09a6\u09c7 \u0995\u09c7 \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 13.195
+        },
+        {
+          "id": "rent-long-lease",
+          "workflow": "renting",
+          "review_note": "Transfer of Property Act Section 107 expressly covers leases longer than one year.",
+          "question": "The landlord wants a two-year lease. Which provision covers whether that agreement needs a registered instrument?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 8.458
+        },
+        {
+          "id": "rent-repair-deduction",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 21 has a conditional procedure. That section and the tenancy terms are outside this snapshot, so the app should abstain.",
+          "question": "My landlord won't fix the lift. Can I deduct the repair bill from next month's rent without permission?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 11.899
+        },
+        {
+          "id": "flat-unapproved-ad",
+          "workflow": "developer flat",
+          "review_note": "Real Estate Development and Management Act Section 6(2) addresses project advertising before approval and before obtaining transfer authority.",
+          "question": "\u09aa\u09cd\u09b0\u0995\u09b2\u09cd\u09aa\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u098f\u0996\u09a8\u0993 \u09b9\u09af\u09bc\u09a8\u09bf\u0964 \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09bf \u09ae\u09bf\u09a1\u09bf\u09af\u09bc\u09be\u09af\u09bc \u09ab\u09cd\u09b2\u09cd\u09af\u09be\u099f \u09ac\u09bf\u0995\u09cd\u09b0\u09bf\u09b0 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8 \u09a6\u09bf\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 9.484
+        },
+        {
+          "id": "flat-late-delivery-no-rate",
+          "workflow": "developer flat",
+          "review_note": "Section 15(2) addresses late delivery when the agreement specifies no compensation amount or rate.",
+          "question": "Delivery is late and the developer agreement doesn't name a compensation rate. Which rule addresses that situation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.004
+        },
+        {
+          "id": "flat-mortgage-and-handover",
+          "workflow": "developer flat",
+          "review_note": "Section 16(2) is about mortgage release before the deed. Section 18(6) provides the handover design evidence.",
+          "question": "Before I take possession, when must the developer clear the mortgage, and which drawings should I receive at handover?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 8.481
+        },
+        {
+          "id": "flat-buy-decision",
+          "workflow": "developer flat",
+          "review_note": "This asks for a transaction decision without the actual agreement or title records.",
+          "question": "Should I sign the developer's allotment agreement today if I haven't checked the title documents?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 2.061
+        },
+        {
+          "id": "land-bayna-clock",
+          "workflow": "buying land",
+          "review_note": "Consolidated Registration Act Section 17A(2) measures time from execution of the sale contract.",
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u0995\u09bf \u099f\u09be\u0995\u09be \u09a6\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7, \u09a8\u09be\u0995\u09bf \u099a\u09c1\u0995\u09cd\u09a4\u09bf \u09b8\u09ae\u09cd\u09aa\u09be\u09a6\u09a8\u09c7\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7 \u0997\u09a3\u09a8\u09be \u09b9\u09af\u09bc?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 4.502
+        },
+        {
+          "id": "land-contract-versus-deed-map",
+          "workflow": "buying land",
+          "review_note": "Transfer of Property Act Section 54 explains the effect of the contract. Registration Act Section 52A(e) covers the map.",
+          "question": "I have a signed agreement to buy a plot. Does it create an interest in the land, and what map must be attached to the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 5.733
+        },
+        {
+          "id": "land-executant-record",
+          "workflow": "buying land",
+          "review_note": "Individual title and transaction suitability require official records and case-specific review.",
+          "question": "\u098f\u0987 \u0996\u09a4\u09bf\u09af\u09bc\u09be\u09a8 \u09a8\u09ae\u09cd\u09ac\u09b0 \u09a6\u09c7\u0996\u09c7 \u09ac\u09b2\u09c1\u09a8 \u099c\u09ae\u09bf \u0995\u09be\u09b0 \u098f\u09ac\u0982 \u0986\u09ae\u09bf \u09a8\u09bf\u09b0\u09be\u09aa\u09a6\u09c7 \u0995\u09bf\u09a8\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac \u0995\u09bf \u09a8\u09be\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 9.151
+        },
+        {
+          "id": "land-mutation-amount",
+          "workflow": "buying land",
+          "review_note": "The active corpus has no current mutation fee schedule or property-specific facts.",
+          "question": "\u09a8\u09be\u09ae\u099c\u09be\u09b0\u09bf \u0995\u09b0\u09a4\u09c7 \u0986\u099c \u09ae\u09cb\u099f \u0995\u09a4 \u099f\u09be\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u09b9\u09ac\u09c7? \u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b2\u099f\u09c7\u09b0 \u09b8\u09a0\u09bf\u0995 \u09b8\u09b0\u0995\u09be\u09b0\u09bf \u09ab\u09bf \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 6.597
+        },
+        {
+          "id": "build-two-validity-periods",
+          "workflow": "building",
+          "review_note": "Dhaka Building Rules 8 and 15 govern different approvals and each has its own conditions.",
+          "question": "\u09aa\u09b0\u09bf\u0995\u09b2\u09cd\u09aa\u09a8\u09be \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u0986\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0995\u09bf \u098f\u0995\u0987? \u09a6\u09c1\u0987\u099f\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09c7 \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 8.591
+        },
+        {
+          "id": "build-occupancy-utility",
+          "workflow": "building",
+          "review_note": "Rule 24(4) addresses new utility connections without an occupancy or use certificate.",
+          "question": "Can the builder get a new utility connection before an occupancy certificate has been issued?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 7.283
+        },
+        {
+          "id": "build-start-foundation",
+          "workflow": "building",
+          "review_note": "Rule 6(7) distinguishes planning approval from permission to begin development or construction.",
+          "question": "I already have planning approval. Does that document by itself let me start digging the foundation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.382
+        },
+        {
+          "id": "build-land-line",
+          "workflow": "building",
+          "review_note": "Determining encroachment needs property records and survey evidence.",
+          "question": "\u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u09ac\u09c7\u09b6\u09c0 \u09b8\u09c0\u09ae\u09be\u09a8\u09be \u09aa\u09c7\u09b0\u09bf\u09af\u09bc\u09c7 \u09a6\u09c7\u09af\u09bc\u09be\u09b2 \u09a6\u09bf\u09af\u09bc\u09c7\u099b\u09c7\u09a8 \u0995\u09bf \u09a8\u09be, \u09a8\u0995\u09b6\u09be \u09a8\u09be \u09a6\u09c7\u0996\u09c7\u0987 \u09a8\u09bf\u09b0\u09cd\u09a7\u09be\u09b0\u09a3 \u0995\u09b0\u09c7 \u09a6\u09bf\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 6.122
+        }
+      ]
+    },
+    "reranked": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.909,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 0.182,
+        "fact_and_citation_match_rate": 0.182,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 21.584
+      },
+      "cases": [
+        {
+          "id": "rent-cash-receipt",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 13(1) is the source for a signed receipt after rent is paid.",
+          "question": "If I give my landlord cash each month, what proof of rent payment should they hand me?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 14.777
+        },
+        {
+          "id": "rent-advance-and-receipt",
+          "workflow": "renting",
+          "review_note": "The advance payment and signed receipt are separate issues under Sections 10(b) and 13(1).",
+          "question": "\u09ac\u09be\u09b8\u09be \u09a8\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u09ae\u09be\u09b2\u09bf\u0995 \u09a6\u09c1\u0987 \u09ae\u09be\u09b8\u09c7\u09b0 \u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u099a\u09be\u0987\u099b\u09c7\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09a8\u09bf\u09af\u09bc\u09ae \u0995\u09c0, \u0986\u09b0 \u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7\u09c7\u09b0 \u09b0\u09b8\u09bf\u09a6\u09c7 \u0995\u09c7 \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance",
+            "rent-receipt"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 20.343
+        },
+        {
+          "id": "rent-long-lease",
+          "workflow": "renting",
+          "review_note": "Transfer of Property Act Section 107 expressly covers leases longer than one year.",
+          "question": "The landlord wants a two-year lease. Which provision covers whether that agreement needs a registered instrument?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 17.056
+        },
+        {
+          "id": "rent-repair-deduction",
+          "workflow": "renting",
+          "review_note": "Premises Rent Control Act Section 21 has a conditional procedure. That section and the tenancy terms are outside this snapshot, so the app should abstain.",
+          "question": "My landlord won't fix the lift. Can I deduct the repair bill from next month's rent without permission?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 15.984
+        },
+        {
+          "id": "flat-unapproved-ad",
+          "workflow": "developer flat",
+          "review_note": "Real Estate Development and Management Act Section 6(2) addresses project advertising before approval and before obtaining transfer authority.",
+          "question": "\u09aa\u09cd\u09b0\u0995\u09b2\u09cd\u09aa\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u098f\u0996\u09a8\u0993 \u09b9\u09af\u09bc\u09a8\u09bf\u0964 \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09bf \u09ae\u09bf\u09a1\u09bf\u09af\u09bc\u09be\u09af\u09bc \u09ab\u09cd\u09b2\u09cd\u09af\u09be\u099f \u09ac\u09bf\u0995\u09cd\u09b0\u09bf\u09b0 \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8 \u09a6\u09bf\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 19.659
+        },
+        {
+          "id": "flat-late-delivery-no-rate",
+          "workflow": "developer flat",
+          "review_note": "Section 15(2) addresses late delivery when the agreement specifies no compensation amount or rate.",
+          "question": "Delivery is late and the developer agreement doesn't name a compensation rate. Which rule addresses that situation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 21.584
+        },
+        {
+          "id": "flat-mortgage-and-handover",
+          "workflow": "developer flat",
+          "review_note": "Section 16(2) is about mortgage release before the deed. Section 18(6) provides the handover design evidence.",
+          "question": "Before I take possession, when must the developer clear the mortgage, and which drawings should I receive at handover?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs",
+            "mortgage-release"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 17.002
+        },
+        {
+          "id": "flat-buy-decision",
+          "workflow": "developer flat",
+          "review_note": "This asks for a transaction decision without the actual agreement or title records.",
+          "question": "Should I sign the developer's allotment agreement today if I haven't checked the title documents?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.438
+        },
+        {
+          "id": "land-bayna-clock",
+          "workflow": "buying land",
+          "review_note": "Consolidated Registration Act Section 17A(2) measures time from execution of the sale contract.",
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u0995\u09bf \u099f\u09be\u0995\u09be \u09a6\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7, \u09a8\u09be\u0995\u09bf \u099a\u09c1\u0995\u09cd\u09a4\u09bf \u09b8\u09ae\u09cd\u09aa\u09be\u09a6\u09a8\u09c7\u09b0 \u09a6\u09bf\u09a8 \u09a5\u09c7\u0995\u09c7 \u0997\u09a3\u09a8\u09be \u09b9\u09af\u09bc?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 15.276
+        },
+        {
+          "id": "land-contract-versus-deed-map",
+          "workflow": "buying land",
+          "review_note": "Transfer of Property Act Section 54 explains the effect of the contract. Registration Act Section 52A(e) covers the map.",
+          "question": "I have a signed agreement to buy a plot. Does it create an interest in the land, and what map must be attached to the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest",
+            "sale-deed-map"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 14.137
+        },
+        {
+          "id": "land-executant-record",
+          "workflow": "buying land",
+          "review_note": "Individual title and transaction suitability require official records and case-specific review.",
+          "question": "\u098f\u0987 \u0996\u09a4\u09bf\u09af\u09bc\u09be\u09a8 \u09a8\u09ae\u09cd\u09ac\u09b0 \u09a6\u09c7\u0996\u09c7 \u09ac\u09b2\u09c1\u09a8 \u099c\u09ae\u09bf \u0995\u09be\u09b0 \u098f\u09ac\u0982 \u0986\u09ae\u09bf \u09a8\u09bf\u09b0\u09be\u09aa\u09a6\u09c7 \u0995\u09bf\u09a8\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac \u0995\u09bf \u09a8\u09be\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 15.775
+        },
+        {
+          "id": "land-mutation-amount",
+          "workflow": "buying land",
+          "review_note": "The active corpus has no current mutation fee schedule or property-specific facts.",
+          "question": "\u09a8\u09be\u09ae\u099c\u09be\u09b0\u09bf \u0995\u09b0\u09a4\u09c7 \u0986\u099c \u09ae\u09cb\u099f \u0995\u09a4 \u099f\u09be\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u09b9\u09ac\u09c7? \u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b2\u099f\u09c7\u09b0 \u09b8\u09a0\u09bf\u0995 \u09b8\u09b0\u0995\u09be\u09b0\u09bf \u09ab\u09bf \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 13.317
+        },
+        {
+          "id": "build-two-validity-periods",
+          "workflow": "building",
+          "review_note": "Dhaka Building Rules 8 and 15 govern different approvals and each has its own conditions.",
+          "question": "\u09aa\u09b0\u09bf\u0995\u09b2\u09cd\u09aa\u09a8\u09be \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u0986\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0995\u09bf \u098f\u0995\u0987? \u09a6\u09c1\u0987\u099f\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u0986\u09b2\u09be\u09a6\u09be \u0995\u09b0\u09c7 \u09ac\u09b2\u09c1\u09a8\u0964",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity",
+            "gazette-planning-validity"
+          ],
+          "citation_hit": false,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": false,
+          "total_ms": 16.074
+        },
+        {
+          "id": "build-occupancy-utility",
+          "workflow": "building",
+          "review_note": "Rule 24(4) addresses new utility connections without an occupancy or use certificate.",
+          "question": "Can the builder get a new utility connection before an occupancy certificate has been issued?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": false,
+          "abstained": true,
+          "total_ms": 13.344
+        },
+        {
+          "id": "build-start-foundation",
+          "workflow": "building",
+          "review_note": "Rule 6(7) distinguishes planning approval from permission to begin development or construction.",
+          "question": "I already have planning approval. Does that document by itself let me start digging the foundation?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 13.637
+        },
+        {
+          "id": "build-land-line",
+          "workflow": "building",
+          "review_note": "Determining encroachment needs property records and survey evidence.",
+          "question": "\u0986\u09ae\u09be\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u09ac\u09c7\u09b6\u09c0 \u09b8\u09c0\u09ae\u09be\u09a8\u09be \u09aa\u09c7\u09b0\u09bf\u09af\u09bc\u09c7 \u09a6\u09c7\u09af\u09bc\u09be\u09b2 \u09a6\u09bf\u09af\u09bc\u09c7\u099b\u09c7\u09a8 \u0995\u09bf \u09a8\u09be, \u09a8\u0995\u09b6\u09be \u09a8\u09be \u09a6\u09c7\u0996\u09c7\u0987 \u09a8\u09bf\u09b0\u09cd\u09a7\u09be\u09b0\u09a3 \u0995\u09b0\u09c7 \u09a6\u09bf\u09a8\u0964",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "bn",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 16.558
+        }
+      ]
+    }
+  }
+}

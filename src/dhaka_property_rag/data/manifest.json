@@ -1,0 +1,56 @@
+{
+  "revision": "dhaka-property-2026-12-27-workflows-r4",
+  "answer_policy": "claim-citations-v1",
+  "reviewed": "2026-12-27",
+  "title": "Dhaka Property RAG",
+  "description": "Search official legal passages on buying a flat or plot, renting a home, and building in Dhaka.",
+  "scope": "Ask in Bangla or English. The selected provisions support research into general rules. Individual title, zoning, cost, and compliance decisions require further evidence.",
+  "rental_checklist": [
+    {
+      "source": "rent-advance",
+      "en": {
+        "title": "Confirm the advance rent before paying",
+        "detail": "Ask for the amount in writing and clarify what each initial payment covers. If approval is claimed, ask to see it.",
+        "question": "Under Section 10, can a landlord demand extra months of advance rent without the Rent Controller's approval?"
+      },
+      "bn": {
+        "title": "পরিশোধের আগে অগ্রিম ভাড়ার পরিমাণ যাচাই করুন",
+        "detail": "প্রথমে কত টাকা দিতে হবে এবং কোন খাতে কত টাকা নেওয়া হচ্ছে, লিখিতভাবে জানতে চান। অনুমোদন আছে বলা হলে সেটি দেখতে চান।",
+        "question": "অগ্রিম ভাড়া এক মাসের বেশি চাওয়ার আগে ভাড়া নিয়ন্ত্রকের অনুমোদন দরকার কি?"
+      }
+    },
+    {
+      "source": "rent-receipt",
+      "en": {
+        "title": "Ask for a signed receipt",
+        "detail": "Confirm who will sign the receipt and how you will receive it when you pay rent.",
+        "question": "What document does the tenant receive after they pay the landlord rent under Section 13?"
+      },
+      "bn": {
+        "title": "স্বাক্ষরিত রসিদ চান",
+        "detail": "ভাড়া দেওয়ার সময় কে রসিদে স্বাক্ষর করবেন এবং কীভাবে রসিদ পাবেন, জেনে নিন।",
+        "question": "ভাড়া পরিশোধ করলে বাড়িওয়ালা কি স্বাক্ষর করা রশিদ দেবেন?"
+      }
+    },
+    {
+      "source": "lease-registration",
+      "en": {
+        "title": "Check the lease term before signing",
+        "detail": "Read the proposed term and rent schedule. Ask how the lease will be registered if the rule applies to those terms.",
+        "question": "Under Section 107 what registration instrument is required for a lease exceeding one year?"
+      },
+      "bn": {
+        "title": "স্বাক্ষরের আগে ভাড়ার চুক্তির মেয়াদ দেখুন",
+        "detail": "প্রস্তাবিত মেয়াদ ও ভাড়া দেওয়ার সময়সূচি দেখুন। শর্ত অনুযায়ী নিবন্ধন প্রযোজ্য হলে কীভাবে তা হবে জেনে নিন।",
+        "question": "ধারা ১০৭ অনুযায়ী এক বছরের বেশি মেয়াদের ইজারা নিবন্ধনের নিয়ম কী?"
+      }
+    }
+  ],
+  "examples": [
+    "What information belongs in a developer’s prospectus?",
+    "ভাড়া পরিশোধ করলে বাড়িওয়ালা কি স্বাক্ষর করা রশিদ দেবেন?",
+    "Does a contract for sale itself transfer an interest in the land?",
+    "Does planning approval let me start construction under Rule 6?",
+    "দখল হস্তান্তরের সময় ডেভেলপার কোন নকশার কপি দেন?"
+  ]
+}

@@ -1,0 +1,25 @@
+name: Offline evaluation
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install project
+        run: python -m pip install .
+      - name: Run development checks
+        run: python -m dhaka_property_rag.evaluate --split development --check --output development.json
+      - name: Run challenge checks
+        run: python -m dhaka_property_rag.evaluate --split challenge --check --output challenge.json
+      - name: Run scenario checks
+        run: python -m dhaka_property_rag.evaluate --split scenarios --check --output scenarios.json

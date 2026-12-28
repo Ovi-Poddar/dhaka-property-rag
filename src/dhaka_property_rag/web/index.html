@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhaka Property RAG</title>
+<style>
+  :root { color-scheme: dark; font: 16px/1.6 system-ui, sans-serif; background: #111714; color: #edf3ed; }
+  body { max-width: 840px; margin: auto; padding: clamp(24px, 7vw, 80px) 24px; }
+  header { border-bottom: 1px solid #37453d; padding-bottom: 22px; margin-bottom: 32px; }
+  h1 { font: 600 clamp(2.6rem, 9vw, 5.1rem)/1 Georgia, serif; letter-spacing: -.07em; margin: 0; }
+  h2 { font-size: 1.15rem; margin: 0 0 12px; }
+  p { margin: 12px 0 0; color: #bccdc2; }
+  form, section { margin-top: 20px; padding: 20px; border: 1px solid #37453d; border-radius: 16px; background: #1a231e; }
+  label { display: block; font-weight: 600; }
+  textarea, select, button { font: inherit; border: 1px solid #4f6255; border-radius: 9px; }
+  textarea { display: block; width: 100%; box-sizing: border-box; min-height: 92px; margin: 8px 0 16px; padding: 12px; background: #111714; color: inherit; resize: vertical; }
+  select { margin-left: 6px; padding: 6px; color: inherit; background: #111714; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  button { background: #bcef9e; color: #172313; padding: 7px 24px; font-weight: 740; cursor: pointer; }
+  button:disabled { opacity: .62; cursor: wait; }
+  a { color: #bcef9e; }
+  #answer, .claim-text { white-space: pre-wrap; overflow-wrap: anywhere; color: inherit; }
+  #answer-claims article + article { border-top: 1px solid #37453d; padding-top: 8px; }
+  #answer-claims ul { margin: 6px 0 12px; font-size: .9rem; }
+  ul { padding-left: 22px; }
+  details { margin-top: 16px; }
+  summary { cursor: pointer; }
+  pre { overflow: auto; padding: 12px; background: #111714; border-radius: 9px; }
+  [hidden] { display: none; }
+  #examples { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+  #examples button { padding: 5px 10px; background: transparent; color: #cbe0d0; font-size: .88rem; font-weight: 500; text-align: left; }
+  #evidence-list article { margin-top: 12px; padding: 10px 14px; border-left: 2px solid #4f6255; }
+  #evidence-list p { overflow-wrap: anywhere; }
+  .checklist { padding: 16px 20px; border: 1px solid #37453d; border-radius: 16px; background: #1a231e; }
+  .checklist summary { font-weight: 740; }
+  .checklist-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
+  #checklist-items { list-style: none; padding: 0; margin: 12px 0 0; }
+  #checklist-items li { padding: 12px 0; border-top: 1px solid #37453d; }
+  #checklist-items label { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+  #checklist-items input { accent-color: #bcef9e; margin: .4em 0 0; }
+  #checklist-items p { margin: 4px 0 8px; }
+  .checklist-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: .9rem; }
+  .checklist-links button { padding: 3px 9px; background: transparent; color: #cbe0d0; font-weight: 500; }
+</style>
+<main>
+  <header>
+    <h1 id="title">Dhaka Property RAG</h1>
+    <p id="description">Search official property-law passages for Dhaka.</p>
+    <p id="provider" hidden></p>
+    <p id="scope" hidden></p>
+    <details id="catalog" hidden><summary>Official sources</summary><ul id="catalog-list"></ul></details>
+  </header>
+  <details id="rental-checklist" class="checklist" hidden>
+    <summary id="checklist-title">Renting a home checklist</summary>
+    <div id="checklist-content">
+      <div class="checklist-controls">
+        <label>Language / ভাষা
+          <select id="checklist-language">
+            <option value="en">English</option>
+            <option value="bn" lang="bn">বাংলা</option>
+          </select>
+        </label>
+        <span id="checklist-progress" role="status"></span>
+      </div>
+      <ol id="checklist-items"></ol>
+      <p id="checklist-scope"></p>
+    </div>
+  </details>
+  <form id="ask">
+    <label for="question">Question</label>
+    <textarea id="question" required maxlength="800" placeholder="What does the API gateway do?"></textarea>
+    <div class="controls">
+      <label for="mode">Retrieval <select id="mode"><option value="hybrid">Hybrid</option><option value="bm25">BM25</option><option value="dense">Dense</option></select></label>
+      <button type="submit">Ask</button>
+    </div>
+    <div id="examples" aria-label="Example questions"></div>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="result" hidden>
+    <h2 id="answer-title">Answer</h2>
+    <p id="answer"></p>
+    <div id="answer-claims" hidden></div>
+    <ul id="sources" aria-label="Sources"></ul>
+    <details id="evidence" hidden><summary>Read the cited source passages</summary><div id="evidence-list"></div></details>
+    <details><summary>Request trace</summary><pre id="trace"></pre></details>
+  </section>
+</main>
+<script>
+  const find = (id) => document.getElementById(id);
+  const form = find('ask');
+  const button = form.querySelector('button');
+  let research = false;
+  function createSourceLink(source) {
+    const anchor = document.createElement('a');
+    anchor.href = source.url;
+    anchor.textContent = source.locator || `${source.section} · lines ${source.line_start}–${source.line_end}`;
+    return anchor;
+  }
+  function sourceLink(source) {
+    const item = document.createElement('li');
+    item.append(createSourceLink(source));
+    if (source.kind) item.append(` · ${source.kind}`);
+    return item;
+  }
+  function claimCard(claim) {
+    const card = document.createElement('article');
+    const text = document.createElement('p');
+    text.className = 'claim-text';
+    text.textContent = claim.text;
+    const sources = document.createElement('ul');
+    sources.setAttribute('aria-label', 'Sources for this point');
+    sources.append(...claim.citations.map(sourceLink));
+    card.append(text, sources);
+    return card;
+  }
+  function fillQuestion(question) {
+    find('question').value = question;
+    find('question').focus();
+  }
+  function showRentalChecklist(steps, sources) {
+    const sourcesById = new Map(sources.map((source) => [source.file, source]));
+    if (!steps?.length || steps.some((step) => !sourcesById.has(step.source))) return;
+    const checked = new Set();
+    const language = find('checklist-language');
+    const labels = {
+      en: {
+        title: 'Renting a home checklist',
+        ask: 'Use this question',
+        progress: (done, total) => `${done} of ${total} checked`,
+        scope: 'Use your actual agreement and receipts to check each item. The cited provisions cover general rules.'
+      },
+      bn: {
+        title: 'বাসা ভাড়ার চেকলিস্ট',
+        ask: 'প্রশ্নটি ব্যবহার করুন',
+        progress: (done, total) => `${done.toLocaleString('bn')} / ${total.toLocaleString('bn')} যাচাই করা হয়েছে`,
+        scope: 'প্রতিটি ধাপ যাচাই করতে আপনার চুক্তি ও রসিদ দেখুন। সূত্রগুলো সাধারণ বিধান ব্যাখ্যা করে।'
+      }
+    };
+    function render() {
+      const lang = language.value;
+      const ui = labels[lang];
+      find('checklist-title').lang = lang;
+      find('checklist-title').textContent = ui.title;
+      find('checklist-items').lang = lang;
+      find('checklist-scope').lang = lang;
+      find('checklist-scope').textContent = ui.scope;
+      const progress = find('checklist-progress');
+      progress.lang = lang;
+      const updateProgress = () => { progress.textContent = ui.progress(checked.size, steps.length); };
+      const items = steps.map((step) => {
+        const {title, detail, question} = step[lang];
+        const item = document.createElement('li');
+        const label = document.createElement('label');
+        const check = document.createElement('input');
+        check.type = 'checkbox';
+        check.checked = checked.has(step.source);
+        check.addEventListener('change', () => {
+          if (check.checked) checked.add(step.source);
+          else checked.delete(step.source);
+          updateProgress();
+        });
+        label.append(check, title);
+        const description = document.createElement('p');
+        description.textContent = detail;
+        const links = document.createElement('div');
+        links.className = 'checklist-links';
+        const ask = document.createElement('button');
+        ask.type = 'button';
+        ask.textContent = ui.ask;
+        ask.addEventListener('click', () => fillQuestion(question));
+        links.append(createSourceLink(sourcesById.get(step.source)), ask);
+        item.append(label, description, links);
+        return item;
+      });
+      find('checklist-items').replaceChildren(...items);
+      updateProgress();
+    }
+    language.addEventListener('change', render);
+    render();
+    find('rental-checklist').hidden = false;
+  }
+  function evidenceCard(source) {
+    const card = document.createElement('article');
+    const original = document.createElement('p');
+    original.lang = source.passage_language;
+    original.style.whiteSpace = 'pre-wrap';
+    original.textContent = source.passage;
+    const notes = document.createElement('details');
+    const label = document.createElement('summary');
+    label.textContent = 'Editorial notes in Bangla and English';
+    const english = document.createElement('p');
+    const bangla = document.createElement('p');
+    english.lang = 'en';
+    english.textContent = source.en;
+    bangla.lang = 'bn';
+    bangla.textContent = source.bn;
+    notes.append(label, english, bangla);
+    card.append(createSourceLink(source), original, notes);
+    return card;
+  }
+  fetch('/health').then((response) => response.json()).then(async (health) => {
+    const provider = find('provider');
+    const labels = {openai: 'OpenAI', ollama: 'Ollama', extractive: 'Offline excerpts'};
+    if (!Object.hasOwn(labels, health.answer_mode)) return;
+    provider.textContent = health.model ? `${labels[health.answer_mode]} · ${health.model}` : labels[health.answer_mode];
+    if (health.embedding_model) provider.textContent += ` · ${health.embedding_model} · ${health.vector_store}`;
+    provider.hidden = false;
+    if (!health.corpus) return;
+    research = true;
+    const {title, description, scope, reviewed, examples, rental_checklist} = health.corpus;
+    if (health.retrieval_modes.includes('reranked')) {
+      find('mode').append(new Option('Hybrid + reranking', 'reranked'));
+    }
+    document.title = title;
+    find('title').textContent = title;
+    find('description').textContent = description;
+    find('scope').textContent = `${scope} Sources reviewed ${reviewed}.`;
+    find('scope').hidden = false;
+    find('question').placeholder = examples[0];
+    for (const question of examples) {
+      const example = document.createElement('button');
+      example.type = 'button';
+      example.textContent = question;
+      example.addEventListener('click', () => fillQuestion(question));
+      find('examples').append(example);
+    }
+    const response = await fetch('/api/sources');
+    const sources = await response.json();
+    find('catalog-list').replaceChildren(...sources.map(sourceLink));
+    find('catalog').hidden = false;
+    showRentalChecklist(rental_checklist, sources);
+  }).catch(() => {});
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const question = find('question').value.trim();
+    if (!question) { find('status').textContent = 'Enter a question.'; return; }
+    button.disabled = true;
+    find('status').textContent = research ? 'Searching the sources…' : 'Searching the guides…';
+    find('result').hidden = true;
+    try {
+      const response = await fetch('/api/ask', { method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({question, mode: find('mode').value}) });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error);
+      const claims = data.claims || [];
+      const hasClaims = claims.length > 0;
+      find('answer-title').textContent = data.trace.answer_mode === 'extractive' && data.citations.length
+        ? (research ? (claims.length > 1 ? 'Original source passages' : 'Original source passage') : 'Evidence excerpt') : 'Answer';
+      find('answer-claims').hidden = !hasClaims;
+      find('answer-claims').replaceChildren(...claims.map(claimCard));
+      find('answer').hidden = hasClaims;
+      find('sources').hidden = hasClaims;
+      find('answer').textContent = data.answer;
+      find('sources').replaceChildren(...data.citations.map(sourceLink));
+      const evidence = data.evidence || [];
+      find('evidence-list').replaceChildren(...evidence.map(evidenceCard));
+      find('evidence').hidden = !evidence.length;
+      find('trace').textContent = JSON.stringify(data.trace, null, 2);
+      find('result').hidden = false;
+      find('status').textContent = '';
+    } catch (error) {
+      find('status').textContent = error.message || 'The request failed.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
+</html>

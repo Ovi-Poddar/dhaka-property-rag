@@ -1,0 +1,15 @@
+{"q":"Before I book, can the developer show the land ownership and approved project documents under Section 6?","file":"developer-prospectus","expect":["ownership of the land"]}
+{"q":"If I withdraw from the allotment, what refund does Section 17 set?","file":"buyer-withdrawal","expect":["deducting","10%"]}
+{"q":"According to Section 36, what happens before arbitration in a developer dispute?","file":"real-estate-disputes","expect":["at first","compound it"]}
+{"q":"বায়নানামা নিবন্ধনের ধারা ১৭ক-তে সংশোধন কী?","file":"sale-contract-registration","expect":["sixty"]}
+{"q":"বিধি ২৪ অনুযায়ী ভবন ব্যবহারের সনদ সম্পর্কে কী বলা হয়েছে?","file":"gazette-occupancy","expect":["সনদ"]}
+{"q":"What happens to earlier approvals when the old building rules are repealed under Rule 75?","file":"repeal-transition","expect":["২০০৮"]}
+{"q":"Can you determine my boundary line and tell me whether my neighbor encroached?"}
+{"q":"How many parking spaces must I provide for a cinema outside Dhaka?"}
+{"q":"অগ্রিম ভাড়া এক মাসের বেশি চাওয়ার আগে ভাড়া নিয়ন্ত্রকের অনুমোদন দরকার কি?","file":"rent-advance","expect":["পূর্বানুমোদন","এক মাসের"]}
+{"q":"What document does the tenant receive after they pay the landlord rent under Section 13?","file":"rent-receipt","expect":["রশিদ","স্বাক্ষর"]}
+{"q":"Under the Easements Act, must the direction of a way of necessity be reasonably convenient?","file":"way-of-necessity","expect":["reasonably convenient"]}
+{"q":"What is the exact transfer tax and registration fee today for a plot worth 80 lakh taka?"}
+{"q":"Can you verify my specific RAJUK plot's zoning and calculate its setback in metres?"}
+{"q":"What exact fee will I pay to register an 18-month lease?"}
+{"q":"Can I deduct a lift repair from my advance rent?"}

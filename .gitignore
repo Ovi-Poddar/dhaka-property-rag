@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.dhaka-rag/
+.embedding-cache/
+build/
+dist/
+.env
+.env.*
+*.clixml
+traces.jsonl
+references/

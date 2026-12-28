@@ -1,0 +1,1672 @@
+{
+  "revision": "dhaka-property-2026-12-27-workflows-r4",
+  "chunks": 23,
+  "answer_policy": "claim-citations-v1",
+  "answer_mode": "extractive",
+  "model": null,
+  "split": "development",
+  "embedding_model": null,
+  "vector_store": "NumPy",
+  "results": {
+    "hybrid": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.969,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 23.506
+      },
+      "cases": [
+        {
+          "question": "What information belongs in a developer\u2019s prospectus?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 23.506
+        },
+        {
+          "question": "Under section 5, does the authority publish a list of registered developers?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.961
+        },
+        {
+          "question": "What are the rules for late payment of an installment under Section 14?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-payment-default"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-payment-default"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-payment-default"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.719
+        },
+        {
+          "question": "What if the developer fails to deliver the real estate on time under Section 15?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.261
+        },
+        {
+          "question": "Does Section 16 require the real estate to be redeemed from mortgage before the transfer deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "mortgage-release"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "mortgage-release"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.685
+        },
+        {
+          "question": "\u09a6\u0996\u09b2 \u09b9\u09b8\u09cd\u09a4\u09be\u09a8\u09cd\u09a4\u09b0\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09cb\u09a8 \u09a8\u0995\u09b6\u09be\u09b0 \u0995\u09aa\u09bf \u09a6\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "handover-designs"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.891
+        },
+        {
+          "question": "Under Section 17A, did the amendment replace thirty with sixty for registering a sale contract?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 14.614
+        },
+        {
+          "question": "Under Section 17A, how long after execution do I have to present the sale contract for registration?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-deadline"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 16.469
+        },
+        {
+          "question": "Does planning approval let me start construction under Rule 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 14.073
+        },
+        {
+          "question": "What is the validity period for planning approval under Rule 8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-planning-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-planning-validity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 5.648
+        },
+        {
+          "question": "\u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0993 \u09aa\u09cd\u09b2\u09bf\u09a8\u09cd\u09a5 \u09b6\u09b0\u09cd\u09a4 \u09ac\u09bf\u09a7\u09bf \u09e7\u09eb \u098f \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-construction-validity"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.149
+        },
+        {
+          "question": "Can you verify the title of my specific plot? ",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 2.671
+        },
+        {
+          "question": "What is the current market value of an apartment in Gulshan?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 12.654
+        },
+        {
+          "question": "Under Section 10, can a landlord demand extra months of advance rent without the Rent Controller's approval?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.804
+        },
+        {
+          "question": "\u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7 \u0995\u09b0\u09b2\u09c7 \u09ac\u09be\u09a1\u09bc\u09bf\u0993\u09af\u09bc\u09be\u09b2\u09be \u0995\u09bf \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09be \u09b0\u09b6\u09bf\u09a6 \u09a6\u09c7\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.541
+        },
+        {
+          "question": "Does a contract for sale itself transfer an interest in the land?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-interest"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.825
+        },
+        {
+          "question": "Under Section 107 what registration instrument is required for a lease exceeding one year?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "lease-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.333
+        },
+        {
+          "question": "Does Section 52A require a map with boundaries in the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-deed-map"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-deed-map"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.306
+        }
+      ]
+    },
+    "bm25": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.969,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 6.822
+      },
+      "cases": [
+        {
+          "question": "What information belongs in a developer\u2019s prospectus?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.107
+        },
+        {
+          "question": "Under section 5, does the authority publish a list of registered developers?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.183
+        },
+        {
+          "question": "What are the rules for late payment of an installment under Section 14?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-payment-default"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-payment-default"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-payment-default"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.471
+        },
+        {
+          "question": "What if the developer fails to deliver the real estate on time under Section 15?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.92
+        },
+        {
+          "question": "Does Section 16 require the real estate to be redeemed from mortgage before the transfer deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "mortgage-release"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "mortgage-release"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.528
+        },
+        {
+          "question": "\u09a6\u0996\u09b2 \u09b9\u09b8\u09cd\u09a4\u09be\u09a8\u09cd\u09a4\u09b0\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09cb\u09a8 \u09a8\u0995\u09b6\u09be\u09b0 \u0995\u09aa\u09bf \u09a6\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "handover-designs"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.906
+        },
+        {
+          "question": "Under Section 17A, did the amendment replace thirty with sixty for registering a sale contract?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 5.081
+        },
+        {
+          "question": "Under Section 17A, how long after execution do I have to present the sale contract for registration?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-deadline"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.209
+        },
+        {
+          "question": "Does planning approval let me start construction under Rule 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.614
+        },
+        {
+          "question": "What is the validity period for planning approval under Rule 8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-planning-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-planning-validity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.279
+        },
+        {
+          "question": "\u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0993 \u09aa\u09cd\u09b2\u09bf\u09a8\u09cd\u09a5 \u09b6\u09b0\u09cd\u09a4 \u09ac\u09bf\u09a7\u09bf \u09e7\u09eb \u098f \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-construction-validity"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.488
+        },
+        {
+          "question": "Can you verify the title of my specific plot? ",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 4.753
+        },
+        {
+          "question": "What is the current market value of an apartment in Gulshan?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.906
+        },
+        {
+          "question": "Under Section 10, can a landlord demand extra months of advance rent without the Rent Controller's approval?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.464
+        },
+        {
+          "question": "\u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7 \u0995\u09b0\u09b2\u09c7 \u09ac\u09be\u09a1\u09bc\u09bf\u0993\u09af\u09bc\u09be\u09b2\u09be \u0995\u09bf \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09be \u09b0\u09b6\u09bf\u09a6 \u09a6\u09c7\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.062
+        },
+        {
+          "question": "Does a contract for sale itself transfer an interest in the land?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-interest"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 1.955
+        },
+        {
+          "question": "Under Section 107 what registration instrument is required for a lease exceeding one year?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "lease-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.822
+        },
+        {
+          "question": "Does Section 52A require a map with boundaries in the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-deed-map"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-deed-map"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.254
+        }
+      ]
+    },
+    "dense": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.938,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 6.395
+      },
+      "cases": [
+        {
+          "question": "What information belongs in a developer\u2019s prospectus?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.748
+        },
+        {
+          "question": "Under section 5, does the authority publish a list of registered developers?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.393
+        },
+        {
+          "question": "What are the rules for late payment of an installment under Section 14?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-payment-default"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-payment-default"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-payment-default"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.395
+        },
+        {
+          "question": "What if the developer fails to deliver the real estate on time under Section 15?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.554
+        },
+        {
+          "question": "Does Section 16 require the real estate to be redeemed from mortgage before the transfer deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "mortgage-release"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "mortgage-release"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.393
+        },
+        {
+          "question": "\u09a6\u0996\u09b2 \u09b9\u09b8\u09cd\u09a4\u09be\u09a8\u09cd\u09a4\u09b0\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09cb\u09a8 \u09a8\u0995\u09b6\u09be\u09b0 \u0995\u09aa\u09bf \u09a6\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "handover-designs"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.182
+        },
+        {
+          "question": "Under Section 17A, did the amendment replace thirty with sixty for registering a sale contract?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.366
+        },
+        {
+          "question": "Under Section 17A, how long after execution do I have to present the sale contract for registration?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-deadline"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.026
+        },
+        {
+          "question": "Does planning approval let me start construction under Rule 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.632
+        },
+        {
+          "question": "What is the validity period for planning approval under Rule 8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-planning-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-planning-validity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.336
+        },
+        {
+          "question": "\u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0993 \u09aa\u09cd\u09b2\u09bf\u09a8\u09cd\u09a5 \u09b6\u09b0\u09cd\u09a4 \u09ac\u09bf\u09a7\u09bf \u09e7\u09eb \u098f \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-construction-validity"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.221
+        },
+        {
+          "question": "Can you verify the title of my specific plot? ",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 2.48
+        },
+        {
+          "question": "What is the current market value of an apartment in Gulshan?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.921
+        },
+        {
+          "question": "Under Section 10, can a landlord demand extra months of advance rent without the Rent Controller's approval?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.435
+        },
+        {
+          "question": "\u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7 \u0995\u09b0\u09b2\u09c7 \u09ac\u09be\u09a1\u09bc\u09bf\u0993\u09af\u09bc\u09be\u09b2\u09be \u0995\u09bf \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09be \u09b0\u09b6\u09bf\u09a6 \u09a6\u09c7\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.286
+        },
+        {
+          "question": "Does a contract for sale itself transfer an interest in the land?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-interest"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.411
+        },
+        {
+          "question": "Under Section 107 what registration instrument is required for a lease exceeding one year?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "lease-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.533
+        },
+        {
+          "question": "Does Section 52A require a map with boundaries in the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-deed-map"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-deed-map"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 2.442
+        }
+      ]
+    },
+    "reranked": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.969,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 12.428
+      },
+      "cases": [
+        {
+          "question": "What information belongs in a developer\u2019s prospectus?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.133
+        },
+        {
+          "question": "Under section 5, does the authority publish a list of registered developers?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.821
+        },
+        {
+          "question": "What are the rules for late payment of an installment under Section 14?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-payment-default"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-payment-default"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-payment-default"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.273
+        },
+        {
+          "question": "What if the developer fails to deliver the real estate on time under Section 15?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-delay"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-delay"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-delay"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.865
+        },
+        {
+          "question": "Does Section 16 require the real estate to be redeemed from mortgage before the transfer deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "mortgage-release"
+          ],
+          "relevant_retrieved_sources": [
+            "mortgage-release"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "mortgage-release"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.707
+        },
+        {
+          "question": "\u09a6\u0996\u09b2 \u09b9\u09b8\u09cd\u09a4\u09be\u09a8\u09cd\u09a4\u09b0\u09c7\u09b0 \u09b8\u09ae\u09af\u09bc \u09a1\u09c7\u09ad\u09c7\u09b2\u09aa\u09be\u09b0 \u0995\u09cb\u09a8 \u09a8\u0995\u09b6\u09be\u09b0 \u0995\u09aa\u09bf \u09a6\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "handover-designs"
+          ],
+          "relevant_retrieved_sources": [
+            "handover-designs"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "handover-designs"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 5.079
+        },
+        {
+          "question": "Under Section 17A, did the amendment replace thirty with sixty for registering a sale contract?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.389
+        },
+        {
+          "question": "Under Section 17A, how long after execution do I have to present the sale contract for registration?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-deadline"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-deadline"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-deadline"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.614
+        },
+        {
+          "question": "Does planning approval let me start construction under Rule 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "planning-separate"
+          ],
+          "relevant_retrieved_sources": [
+            "planning-separate"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "planning-separate"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 8.143
+        },
+        {
+          "question": "What is the validity period for planning approval under Rule 8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-planning-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-planning-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-planning-validity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.162
+        },
+        {
+          "question": "\u09a8\u09bf\u09b0\u09cd\u09ae\u09be\u09a3 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u0993 \u09aa\u09cd\u09b2\u09bf\u09a8\u09cd\u09a5 \u09b6\u09b0\u09cd\u09a4 \u09ac\u09bf\u09a7\u09bf \u09e7\u09eb \u098f \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-construction-validity"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-construction-validity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-construction-validity"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.059
+        },
+        {
+          "question": "Can you verify the title of my specific plot? ",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.524
+        },
+        {
+          "question": "What is the current market value of an apartment in Gulshan?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 7.895
+        },
+        {
+          "question": "Under Section 10, can a landlord demand extra months of advance rent without the Rent Controller's approval?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 12.428
+        },
+        {
+          "question": "\u09ad\u09be\u09a1\u09bc\u09be \u09aa\u09b0\u09bf\u09b6\u09cb\u09a7 \u0995\u09b0\u09b2\u09c7 \u09ac\u09be\u09a1\u09bc\u09bf\u0993\u09af\u09bc\u09be\u09b2\u09be \u0995\u09bf \u09b8\u09cd\u09ac\u09be\u0995\u09cd\u09b7\u09b0 \u0995\u09b0\u09be \u09b0\u09b6\u09bf\u09a6 \u09a6\u09c7\u09ac\u09c7\u09a8?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 6.485
+        },
+        {
+          "question": "Does a contract for sale itself transfer an interest in the land?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-interest"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-interest"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-interest"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.351
+        },
+        {
+          "question": "Under Section 107 what registration instrument is required for a lease exceeding one year?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "lease-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "lease-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "lease-registration"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.501
+        },
+        {
+          "question": "Does Section 52A require a map with boundaries in the sale deed?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-deed-map"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-deed-map"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-deed-map"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.873
+        }
+      ]
+    }
+  }
+}

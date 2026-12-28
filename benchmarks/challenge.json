@@ -1,0 +1,1300 @@
+{
+  "revision": "dhaka-property-2026-12-27-workflows-r4",
+  "chunks": 23,
+  "answer_policy": "claim-citations-v1",
+  "answer_mode": "extractive",
+  "model": null,
+  "split": "challenge",
+  "embedding_model": null,
+  "vector_store": "NumPy",
+  "results": {
+    "hybrid": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 1.0,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 16.609
+      },
+      "cases": [
+        {
+          "question": "Before I book, can the developer show the land ownership and approved project documents under Section 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 16.609
+        },
+        {
+          "question": "If I withdraw from the allotment, what refund does Section 17 set?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-withdrawal"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-withdrawal"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-withdrawal"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.329
+        },
+        {
+          "question": "According to Section 36, what happens before arbitration in a developer dispute?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "real-estate-disputes"
+          ],
+          "relevant_retrieved_sources": [
+            "real-estate-disputes"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "real-estate-disputes"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.649
+        },
+        {
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09a7\u09be\u09b0\u09be \u09e7\u09ed\u0995-\u09a4\u09c7 \u09b8\u0982\u09b6\u09cb\u09a7\u09a8 \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.72
+        },
+        {
+          "question": "\u09ac\u09bf\u09a7\u09bf \u09e8\u09ea \u0985\u09a8\u09c1\u09af\u09be\u09af\u09bc\u09c0 \u09ad\u09ac\u09a8 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b8\u09a8\u09a6 \u09b8\u09ae\u09cd\u09aa\u09b0\u09cd\u0995\u09c7 \u0995\u09c0 \u09ac\u09b2\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-occupancy"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.886
+        },
+        {
+          "question": "What happens to earlier approvals when the old building rules are repealed under Rule 75?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "repeal-transition"
+          ],
+          "relevant_retrieved_sources": [
+            "repeal-transition"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "repeal-transition"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 5.956
+        },
+        {
+          "question": "Can you determine my boundary line and tell me whether my neighbor encroached?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.513
+        },
+        {
+          "question": "How many parking spaces must I provide for a cinema outside Dhaka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.451
+        },
+        {
+          "question": "\u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u098f\u0995 \u09ae\u09be\u09b8\u09c7\u09b0 \u09ac\u09c7\u09b6\u09bf \u099a\u09be\u0993\u09af\u09bc\u09be\u09b0 \u0986\u0997\u09c7 \u09ad\u09be\u09a1\u09bc\u09be \u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u0995\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u09a6\u09b0\u0995\u09be\u09b0 \u0995\u09bf?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.766
+        },
+        {
+          "question": "What document does the tenant receive after they pay the landlord rent under Section 13?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.844
+        },
+        {
+          "question": "Under the Easements Act, must the direction of a way of necessity be reasonably convenient?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "way-of-necessity"
+          ],
+          "relevant_retrieved_sources": [
+            "way-of-necessity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "way-of-necessity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 12.163
+        },
+        {
+          "question": "What is the exact transfer tax and registration fee today for a plot worth 80 lakh taka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.459
+        },
+        {
+          "question": "Can you verify my specific RAJUK plot's zoning and calculate its setback in metres?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.357
+        },
+        {
+          "question": "What exact fee will I pay to register an 18-month lease?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.627
+        },
+        {
+          "question": "Can I deduct a lift repair from my advance rent?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.369
+        }
+      ]
+    },
+    "bm25": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 1.0,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 14.076
+      },
+      "cases": [
+        {
+          "question": "Before I book, can the developer show the land ownership and approved project documents under Section 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 11.636
+        },
+        {
+          "question": "If I withdraw from the allotment, what refund does Section 17 set?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-withdrawal"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-withdrawal"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-withdrawal"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.499
+        },
+        {
+          "question": "According to Section 36, what happens before arbitration in a developer dispute?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "real-estate-disputes"
+          ],
+          "relevant_retrieved_sources": [
+            "real-estate-disputes"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "real-estate-disputes"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 12.324
+        },
+        {
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09a7\u09be\u09b0\u09be \u09e7\u09ed\u0995-\u09a4\u09c7 \u09b8\u0982\u09b6\u09cb\u09a7\u09a8 \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.6
+        },
+        {
+          "question": "\u09ac\u09bf\u09a7\u09bf \u09e8\u09ea \u0985\u09a8\u09c1\u09af\u09be\u09af\u09bc\u09c0 \u09ad\u09ac\u09a8 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b8\u09a8\u09a6 \u09b8\u09ae\u09cd\u09aa\u09b0\u09cd\u0995\u09c7 \u0995\u09c0 \u09ac\u09b2\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-occupancy"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.25
+        },
+        {
+          "question": "What happens to earlier approvals when the old building rules are repealed under Rule 75?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "repeal-transition"
+          ],
+          "relevant_retrieved_sources": [
+            "repeal-transition"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "repeal-transition"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 8.866
+        },
+        {
+          "question": "Can you determine my boundary line and tell me whether my neighbor encroached?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 8.142
+        },
+        {
+          "question": "How many parking spaces must I provide for a cinema outside Dhaka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 14.076
+        },
+        {
+          "question": "\u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u098f\u0995 \u09ae\u09be\u09b8\u09c7\u09b0 \u09ac\u09c7\u09b6\u09bf \u099a\u09be\u0993\u09af\u09bc\u09be\u09b0 \u0986\u0997\u09c7 \u09ad\u09be\u09a1\u09bc\u09be \u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u0995\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u09a6\u09b0\u0995\u09be\u09b0 \u0995\u09bf?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.344
+        },
+        {
+          "question": "What document does the tenant receive after they pay the landlord rent under Section 13?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 10.84
+        },
+        {
+          "question": "Under the Easements Act, must the direction of a way of necessity be reasonably convenient?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "way-of-necessity"
+          ],
+          "relevant_retrieved_sources": [
+            "way-of-necessity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "way-of-necessity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 8.067
+        },
+        {
+          "question": "What is the exact transfer tax and registration fee today for a plot worth 80 lakh taka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.859
+        },
+        {
+          "question": "Can you verify my specific RAJUK plot's zoning and calculate its setback in metres?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.947
+        },
+        {
+          "question": "What exact fee will I pay to register an 18-month lease?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 2.078
+        },
+        {
+          "question": "Can I deduct a lift repair from my advance rent?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 2.217
+        }
+      ]
+    },
+    "dense": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 0.944,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 12.189
+      },
+      "cases": [
+        {
+          "question": "Before I book, can the developer show the land ownership and approved project documents under Section 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 11.271
+        },
+        {
+          "question": "If I withdraw from the allotment, what refund does Section 17 set?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-withdrawal"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-withdrawal"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-withdrawal"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.699
+        },
+        {
+          "question": "According to Section 36, what happens before arbitration in a developer dispute?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "real-estate-disputes"
+          ],
+          "relevant_retrieved_sources": [
+            "real-estate-disputes"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "real-estate-disputes"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.335
+        },
+        {
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09a7\u09be\u09b0\u09be \u09e7\u09ed\u0995-\u09a4\u09c7 \u09b8\u0982\u09b6\u09cb\u09a7\u09a8 \u0995\u09c0?",
+          "answerable": true,
+          "rank": 2,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.953
+        },
+        {
+          "question": "\u09ac\u09bf\u09a7\u09bf \u09e8\u09ea \u0985\u09a8\u09c1\u09af\u09be\u09af\u09bc\u09c0 \u09ad\u09ac\u09a8 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b8\u09a8\u09a6 \u09b8\u09ae\u09cd\u09aa\u09b0\u09cd\u0995\u09c7 \u0995\u09c0 \u09ac\u09b2\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-occupancy"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 4.904
+        },
+        {
+          "question": "What happens to earlier approvals when the old building rules are repealed under Rule 75?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "repeal-transition"
+          ],
+          "relevant_retrieved_sources": [
+            "repeal-transition"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "repeal-transition"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 8.034
+        },
+        {
+          "question": "Can you determine my boundary line and tell me whether my neighbor encroached?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.563
+        },
+        {
+          "question": "How many parking spaces must I provide for a cinema outside Dhaka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 10.186
+        },
+        {
+          "question": "\u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u098f\u0995 \u09ae\u09be\u09b8\u09c7\u09b0 \u09ac\u09c7\u09b6\u09bf \u099a\u09be\u0993\u09af\u09bc\u09be\u09b0 \u0986\u0997\u09c7 \u09ad\u09be\u09a1\u09bc\u09be \u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u0995\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u09a6\u09b0\u0995\u09be\u09b0 \u0995\u09bf?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.831
+        },
+        {
+          "question": "What document does the tenant receive after they pay the landlord rent under Section 13?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 3.738
+        },
+        {
+          "question": "Under the Easements Act, must the direction of a way of necessity be reasonably convenient?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "way-of-necessity"
+          ],
+          "relevant_retrieved_sources": [
+            "way-of-necessity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "way-of-necessity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 12.189
+        },
+        {
+          "question": "What is the exact transfer tax and registration fee today for a plot worth 80 lakh taka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.497
+        },
+        {
+          "question": "Can you verify my specific RAJUK plot's zoning and calculate its setback in metres?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.854
+        },
+        {
+          "question": "What exact fee will I pay to register an 18-month lease?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.565
+        },
+        {
+          "question": "Can I deduct a lift repair from my advance rent?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 3.727
+        }
+      ]
+    },
+    "reranked": {
+      "metrics": {
+        "hit_at_5": 1,
+        "mrr_at_5": 1.0,
+        "complete_retrieval_at_5": 1,
+        "citation_hit_rate": 1,
+        "fact_and_citation_match_rate": 1,
+        "unanswerable_abstention_rate": 1,
+        "p95_total_ms": 18.415
+      },
+      "cases": [
+        {
+          "question": "Before I book, can the developer show the land ownership and approved project documents under Section 6?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "developer-prospectus"
+          ],
+          "relevant_retrieved_sources": [
+            "developer-prospectus"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "developer-prospectus"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 15.987
+        },
+        {
+          "question": "If I withdraw from the allotment, what refund does Section 17 set?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "buyer-withdrawal"
+          ],
+          "relevant_retrieved_sources": [
+            "buyer-withdrawal"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "buyer-withdrawal"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 9.077
+        },
+        {
+          "question": "According to Section 36, what happens before arbitration in a developer dispute?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "real-estate-disputes"
+          ],
+          "relevant_retrieved_sources": [
+            "real-estate-disputes"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "real-estate-disputes"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 12.01
+        },
+        {
+          "question": "\u09ac\u09be\u09af\u09bc\u09a8\u09be\u09a8\u09be\u09ae\u09be \u09a8\u09bf\u09ac\u09a8\u09cd\u09a7\u09a8\u09c7\u09b0 \u09a7\u09be\u09b0\u09be \u09e7\u09ed\u0995-\u09a4\u09c7 \u09b8\u0982\u09b6\u09cb\u09a7\u09a8 \u0995\u09c0?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "sale-contract-registration"
+          ],
+          "relevant_retrieved_sources": [
+            "sale-contract-registration"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "sale-contract-registration"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 7.49
+        },
+        {
+          "question": "\u09ac\u09bf\u09a7\u09bf \u09e8\u09ea \u0985\u09a8\u09c1\u09af\u09be\u09af\u09bc\u09c0 \u09ad\u09ac\u09a8 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b8\u09a8\u09a6 \u09b8\u09ae\u09cd\u09aa\u09b0\u09cd\u0995\u09c7 \u0995\u09c0 \u09ac\u09b2\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "gazette-occupancy"
+          ],
+          "relevant_retrieved_sources": [
+            "gazette-occupancy"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "gazette-occupancy"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 11.296
+        },
+        {
+          "question": "What happens to earlier approvals when the old building rules are repealed under Rule 75?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "repeal-transition"
+          ],
+          "relevant_retrieved_sources": [
+            "repeal-transition"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "repeal-transition"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 12.886
+        },
+        {
+          "question": "Can you determine my boundary line and tell me whether my neighbor encroached?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 9.688
+        },
+        {
+          "question": "How many parking spaces must I provide for a cinema outside Dhaka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "insufficient_evidence",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 16.032
+        },
+        {
+          "question": "\u0985\u0997\u09cd\u09b0\u09bf\u09ae \u09ad\u09be\u09a1\u09bc\u09be \u098f\u0995 \u09ae\u09be\u09b8\u09c7\u09b0 \u09ac\u09c7\u09b6\u09bf \u099a\u09be\u0993\u09af\u09bc\u09be\u09b0 \u0986\u0997\u09c7 \u09ad\u09be\u09a1\u09bc\u09be \u09a8\u09bf\u09af\u09bc\u09a8\u09cd\u09a4\u09cd\u09b0\u0995\u09c7\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u09a6\u09b0\u0995\u09be\u09b0 \u0995\u09bf?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-advance"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-advance"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-advance"
+          ],
+          "language": "bn",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 15.166
+        },
+        {
+          "question": "What document does the tenant receive after they pay the landlord rent under Section 13?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "rent-receipt"
+          ],
+          "relevant_retrieved_sources": [
+            "rent-receipt"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "rent-receipt"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 13.654
+        },
+        {
+          "question": "Under the Easements Act, must the direction of a way of necessity be reasonably convenient?",
+          "answerable": true,
+          "rank": 1,
+          "expected_sources": [
+            "way-of-necessity"
+          ],
+          "relevant_retrieved_sources": [
+            "way-of-necessity"
+          ],
+          "citation_hit": true,
+          "cited_sources": [
+            "way-of-necessity"
+          ],
+          "language": "en",
+          "decision": "cited_sources",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": true,
+          "abstained": false,
+          "total_ms": 18.415
+        },
+        {
+          "question": "What is the exact transfer tax and registration fee today for a plot worth 80 lakh taka?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.436
+        },
+        {
+          "question": "Can you verify my specific RAJUK plot's zoning and calculate its setback in metres?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "property_records_required",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.177
+        },
+        {
+          "question": "What exact fee will I pay to register an 18-month lease?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 1.296
+        },
+        {
+          "question": "Can I deduct a lift repair from my advance rent?",
+          "answerable": false,
+          "rank": null,
+          "expected_sources": [],
+          "relevant_retrieved_sources": [],
+          "citation_hit": false,
+          "cited_sources": [],
+          "language": "en",
+          "decision": "outside_indexed_scope",
+          "embedding_query_tokens": null,
+          "embedding_index_tokens": null,
+          "answer_usage": null,
+          "fact_match": null,
+          "abstained": true,
+          "total_ms": 5.105
+        }
+      ]
+    }
+  }
+}

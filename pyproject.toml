@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dhaka-property-rag"
+version = "0.1.0"
+description = "Bilingual, citation-grounded property research for Dhaka."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=1,<2",
+  "langsmith>=0.3,<1",
+  "numpy>=1.24,<3",
+  "typing-extensions>=4.7,<5",
+]
+
+[project.optional-dependencies]
+openai = ["lancedb==0.40.0"]
+ingest = ["pypdf>=6,<8"]
+
+[project.scripts]
+dhaka-property-rag = "dhaka_property_rag.server:main"
+dhaka-property-rag-eval = "dhaka_property_rag.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+dhaka_property_rag = ["data/*.json", "data/*.jsonl", "data/evals/*.jsonl", "web/*.html"]
